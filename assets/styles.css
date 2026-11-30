@@ -387,3 +387,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { border-color
 .inspect-banner { background: var(--blue-600); padding: 22px 0; }
 .inspect-banner__text { margin: 0; text-align: center; color: #fff; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; line-height: 1.1; font-size: clamp(1.75rem, 1.2rem + 2.2vw, 3rem); }
 @media (max-width: 599px) { .inspect-banner { padding: 18px 0; } .inspect-banner__text { letter-spacing: .05em; } }
+
+/* Rounded inset slogan banner with larger display lettering. */
+.inspect-banner { width: calc(100% - 2 * var(--gutter)); max-width: var(--container); margin: 0 auto; border-radius: 12px; }
+.inspect-banner__text { font-size: clamp(2rem, 1.4rem + 3.5vw, 4rem); }
