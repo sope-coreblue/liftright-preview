@@ -363,3 +363,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { border-color
 @media (min-width: 900px) { .hero--construction .hero__grid { min-height: 340px; } }
 @media (max-width: 899px) { .hero--construction { background-position: 65% center; background-image: linear-gradient(90deg, rgba(0,28,53,.87), rgba(0,28,53,.55)), url("/assets/hero-background.webp"); } }
 .hero--construction .hero__media.rv-slot { background: rgba(0,28,53,.42); }
+
+/* Preserve the complete equipment lineup without cropping. */
+.hero__media--lineup img { width: 100%; height: auto; aspect-ratio: 1648 / 928; object-fit: contain; }
+.hero__media--lineup figcaption { margin-top: 6px; font-size: .75rem; color: #fff; text-shadow: 0 1px 3px #002c55; text-align: right; }
