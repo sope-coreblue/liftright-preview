@@ -358,10 +358,10 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { border-color
 .site-header .brand__mark { transform: translateY(-4px); }
 
 /* Homepage: approved construction-site illustration with a contrast gradient. */
-.hero--construction { background-color: var(--navy-900); background-image: linear-gradient(90deg, rgba(0,28,53,.89) 0%, rgba(0,28,53,.76) 35%, rgba(0,28,53,.28) 66%, rgba(0,28,53,.12) 100%), url("/assets/hero-background.webp"); background-size: cover; background-position: center 35%; background-repeat: no-repeat; }
+.hero--construction { background-color: var(--navy-900); background-image: linear-gradient(90deg, rgba(0,28,53,.89) 0%, rgba(0,28,53,.76) 35%, rgba(0,28,53,.28) 66%, rgba(0,28,53,.12) 100%), url("/assets/hero-background.webp"); background-size: cover; background-position: center 25%; background-repeat: no-repeat; }
 .hero--construction .hero__grid { min-height: 320px; }
 @media (min-width: 900px) { .hero--construction .hero__grid { min-height: 340px; } }
-@media (max-width: 899px) { .hero--construction { background-position: 65% 35%; background-image: linear-gradient(90deg, rgba(0,28,53,.87), rgba(0,28,53,.55)), url("/assets/hero-background.webp"); } }
+@media (max-width: 899px) { .hero--construction { background-position: 65% 25%; background-image: linear-gradient(90deg, rgba(0,28,53,.87), rgba(0,28,53,.55)), url("/assets/hero-background.webp"); } }
 .hero--construction .hero__media.rv-slot { background: rgba(0,28,53,.42); }
 
 /* Preserve the complete equipment lineup without cropping. */
