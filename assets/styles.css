@@ -367,3 +367,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { border-color
 /* Preserve the complete equipment lineup without cropping. */
 .hero__media--lineup img { width: 100%; height: auto; aspect-ratio: 1648 / 928; object-fit: contain; }
 .hero__media--lineup figcaption { margin-top: 6px; font-size: .75rem; color: #fff; text-shadow: 0 1px 3px #002c55; text-align: right; }
+
+/* Lower hero calls to action to reveal more of the telehandler behind them. */
+.hero--construction .hero__copy .actions { position: relative; top: 24px; }
+@media (max-width: 599px) { .hero--construction .hero__copy .actions { top: 16px; } }
