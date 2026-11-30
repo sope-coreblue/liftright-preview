@@ -337,3 +337,9 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { border-color
 
 .area-line { margin-top: var(--s4); color: var(--ink-700); max-width: 62ch; }
 .regions { margin-bottom: var(--s4); }
+
+/* LiftRight wordmark */
+.brand__line1:has(.brand__right) { font-family: "Arial Black", "Segoe UI", Arial, sans-serif; font-weight: 900; font-size: 1.25rem; letter-spacing: -.045em; white-space: nowrap; }
+.brand__right { color: var(--steel-500); }
+.brand--footer .brand__right { color: var(--steel-300); }
+.brand__text:has(.brand__right) .brand__line2 { font-weight: 800; letter-spacing: .035em; white-space: nowrap; }
