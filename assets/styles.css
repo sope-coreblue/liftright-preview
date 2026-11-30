@@ -391,3 +391,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { border-color
 /* Rounded inset slogan banner with larger display lettering. */
 .inspect-banner { width: calc(100% - 2 * var(--gutter)); max-width: var(--container); margin: 0 auto; border-radius: 12px; }
 .inspect-banner__text { font-size: clamp(2rem, 1.4rem + 3.5vw, 4rem); }
+
+/* Center the slogan banner over the hero/white-section boundary. */
+.inspect-banner { position: relative; z-index: 2; margin: 0 auto; transform: translateY(-50%); margin-bottom: -57px; }
+@media (max-width: 599px) { .inspect-banner { margin-bottom: -36px; } }
