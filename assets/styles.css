@@ -395,3 +395,12 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { border-color
 /* Center the slogan banner over the hero/white-section boundary. */
 .inspect-banner { position: relative; z-index: 2; margin: 0 auto; transform: translateY(-50%); margin-bottom: -57px; }
 @media (max-width: 599px) { .inspect-banner { margin-bottom: -36px; } }
+
+/* Balance homepage headline, description and calls to action. */
+.hero--construction .hero__copy { display: flex; flex-direction: column; gap: 24px; }
+.hero--construction .hero__copy h1, .hero--construction .hero__copy .lead { margin: 0; }
+.hero--construction .hero__copy .actions { position: static; margin: 0; }
+/* Keep the overlapping rounded banner, with a more proportionate slogan. */
+.inspect-banner__text { font-size: clamp(1.5rem, 1.15rem + 2.1vw, 2.75rem); letter-spacing: .055em; }
+.inspect-banner { margin-bottom: -46px; }
+@media (max-width: 599px) { .hero--construction .hero__copy { gap: 20px; } .inspect-banner { margin-bottom: -32px; } .inspect-banner__text { letter-spacing: .035em; } }
