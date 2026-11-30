@@ -383,24 +383,17 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { border-color
   .field-visit__figure figcaption { grid-column: 2; grid-row: 1; }
 }
 
-/* Homepage slogan banner directly below the hero. */
-.inspect-banner { background: var(--blue-600); padding: 22px 0; }
-.inspect-banner__text { margin: 0; text-align: center; color: #fff; font-weight: 500; text-transform: uppercase; letter-spacing: .08em; line-height: 1.1; font-size: clamp(1.75rem, 1.2rem + 2.2vw, 3rem); }
-@media (max-width: 599px) { .inspect-banner { padding: 18px 0; } .inspect-banner__text { letter-spacing: .05em; } }
-
-/* Rounded inset slogan banner with larger display lettering. */
-.inspect-banner { width: calc(100% - 2 * var(--gutter)); max-width: var(--container); margin: 0 auto; border-radius: 12px; }
-.inspect-banner__text { font-size: clamp(2rem, 1.4rem + 3.5vw, 4rem); }
-
-/* Center the slogan banner over the hero/white-section boundary. */
-.inspect-banner { position: relative; z-index: 2; margin: 0 auto; transform: translateY(-50%); margin-bottom: -57px; }
-@media (max-width: 599px) { .inspect-banner { margin-bottom: -36px; } }
-
 /* Balance homepage headline, description and calls to action. */
 .hero--construction .hero__copy { display: flex; flex-direction: column; gap: 24px; }
 .hero--construction .hero__copy h1, .hero--construction .hero__copy .lead { margin: 0; }
 .hero--construction .hero__copy .actions { position: static; margin: 0; }
-/* Keep the overlapping rounded banner, with a more proportionate slogan. */
-.inspect-banner__text { font-size: clamp(1.5rem, 1.15rem + 2.1vw, 2.75rem); letter-spacing: .055em; }
-.inspect-banner { margin-bottom: -46px; }
-@media (max-width: 599px) { .hero--construction .hero__copy { gap: 20px; } .inspect-banner { margin-bottom: -32px; } .inspect-banner__text { letter-spacing: .035em; } }
+.hero--construction .hero__copy .hero__tagline {
+  margin: 0 0 8px;
+  color: #e5eef5;
+  font-size: .8rem;
+  font-weight: 600;
+  letter-spacing: .1em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+@media (max-width: 599px) { .hero--construction .hero__copy { gap: 20px; } }
