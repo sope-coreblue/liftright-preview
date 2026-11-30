@@ -371,3 +371,14 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { border-color
 /* Lower hero calls to action to reveal more of the telehandler behind them. */
 .hero--construction .hero__copy .actions { position: relative; top: 24px; }
 @media (max-width: 599px) { .hero--construction .hero__copy .actions { top: 16px; } }
+
+/* Homepage field photograph */
+.field-visit { background: var(--surface-alt); }
+.field-visit__figure { display: grid; align-items: center; gap: var(--s5); }
+.field-visit__figure p { color: var(--ink-700); max-width: 34ch; }
+.field-visit__figure img { display: block; width: 100%; border-radius: 4px; }
+@media (min-width: 768px) {
+  .field-visit__figure { grid-template-columns: 3fr 2fr; gap: var(--s8); }
+  .field-visit__figure img { grid-column: 1; grid-row: 1; }
+  .field-visit__figure figcaption { grid-column: 2; grid-row: 1; }
+}
