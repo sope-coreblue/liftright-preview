@@ -141,7 +141,7 @@ body.rv-hidden .rv-chip, body.rv-hidden .rv-notes, body.rv-hidden .rv-slot { dis
 .svc-head .rv-chip { color: #fff; border-color: rgba(255,255,255,.6); background: rgba(255,255,255,.08); }
 .svc-head__grid { display: grid; gap: var(--s6); align-items: start; }
 .svc-head__media { margin: 0; }
-.svc-head__media img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 4px; display: block; }
+.svc-head__media img { width: 100%; height: auto; border-radius: 4px; display: block; }
 .svc-head .rv-slot { background: rgba(255,255,255,.06); border-color: var(--steel-300); color: rgba(255,255,255,.85); }
 @media (min-width: 900px) { .svc-head__grid { grid-template-columns: 7fr 5fr; gap: var(--s8); } }
 
