@@ -353,3 +353,6 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { border-color
 /* Slightly larger LR mark for balanced header proportions. */
 .site-header .brand__mark { height: 48px; width: auto; flex-shrink: 0; }
 @media (max-width: 400px) { .site-header .brand__mark { height: 44px; } }
+
+/* Align the visible LR mark baseline with the wordmark. */
+.site-header .brand__mark { transform: translateY(-4px); }
