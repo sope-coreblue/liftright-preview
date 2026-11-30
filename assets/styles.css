@@ -108,7 +108,7 @@ body.rv-hidden .rv-chip, body.rv-hidden .rv-notes, body.rv-hidden .rv-slot { dis
 
 /* Buttons */
 .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 20px; font-weight: 700; font-size: 1rem; text-decoration: none; border-radius: 3px; border: 2px solid transparent; cursor: pointer; font-family: inherit; text-align: center; line-height: 1.2; }
-.btn--primary { background: var(--maple); color: #fff; border-color: var(--maple); clip-path: var(--cut); }
+.btn--primary { background: var(--maple); color: #fff; border-color: var(--maple); clip-path: none; }
 .btn--primary:hover { background: var(--maple-dark); border-color: var(--maple-dark); color: #fff; }
 .hero .btn--primary, .svc-head .btn--primary { border-color: var(--steel-300); }
 .btn--ghost { background: transparent; color: var(--navy-900); border-color: var(--navy-900); }
